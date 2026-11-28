@@ -9,6 +9,5 @@ class Solution {
         for(int num:nums) ans+=num-min;
 
         return ans;
-
     }
 }
